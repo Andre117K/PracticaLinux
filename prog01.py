@@ -1,1 +1,2 @@
-print("Mi primer programa en python")
+nombre="Migoyo Wawikita"
+print(f"Hola {nombre}")
